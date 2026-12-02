@@ -5,7 +5,6 @@
 <p align="center">
   <a href="https://github.com/ekansh111/systematic-trading-platform"><img src="https://img.shields.io/badge/Live_platform-how_it_works-38bdf8?style=for-the-badge&labelColor=0b1220" alt="Live platform write-up"></a>
   <a href="https://github.com/ekansh111/unholy-grails-momentum"><img src="https://img.shields.io/badge/Research-momentum_backtests-a78bfa?style=for-the-badge&labelColor=0b1220" alt="Momentum research"></a>
-  <a href="https://github.com/ekansh111/Kite_Automation"><img src="https://img.shields.io/badge/Code-Kite__Automation-22c55e?style=for-the-badge&labelColor=0b1220" alt="Platform code"></a>
 </p>
 
 ---
@@ -87,16 +86,7 @@ Clenow on survivorship-aware data.
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-#### [🐍 Kite_Automation](https://github.com/ekansh111/Kite_Automation)
-The working code: Flask webhook server, position engine, order execution, broker adapters and
-141 test files.
-
-`flask` `kiteconnect` `aws`
-
-</td>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 #### [🕯️ StockPriceAnalyzer](https://github.com/ekansh111/StockPriceAnalyzer)
 An early project: moving-average crossover buy and sell signals from a daily price series.
